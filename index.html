@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24152f">
+  <meta name="description" content="VISHU — 365 days of us. A little universe made with love.">
+  <title>VISHU — 365 Days of Us ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div id="heart-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Vishu home"><span class="brand-heart">♥</span> VISHU <span class="brand-sub">our little universe</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#story">Our story</a><a href="#moments">Little moments</a><a href="#letter">A letter</a><a href="#promise">The future</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-stars" aria-hidden="true">✦　·　✧　　 ✦　　·　✧</div>
+      <p class="eyebrow reveal">A little something, made just for you</p>
+      <h1 class="hero-title reveal">365 days of <em>us.</em></h1>
+      <p class="hero-name reveal">For my favourite person, Vishu <span>♡</span></p>
+      <p class="hero-copy reveal">From school friends to something much more special.<br>One year of memories, laughter, and choosing each other.</p>
+      <div class="counter-card reveal">
+        <span class="counter-label">A whole year of us</span>
+        <div class="counter" id="counter">
+          <div><strong id="days">365</strong><small>days</small></div><i>·</i>
+          <div><strong id="hours">00</strong><small>hours</small></div><i>·</i>
+          <div><strong id="minutes">00</strong><small>minutes</small></div><i>·</i>
+          <div><strong id="seconds">00</strong><small>seconds</small></div>
+        </div>
+        <span class="counter-note">and counting, always ✨</span>
+      </div>
+      <a class="primary-button reveal" href="#story">Come relive our story <span>↓</span></a>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>⌄</span></div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading reveal"><p class="eyebrow">Chapter one · the beginning</p><h2>It started with a <em>hello.</em></h2><p>And somehow, that hello became my favourite story.</p></div>
+      <div class="story-grid">
+        <article class="story-card reveal"><span class="chapter-number">01</span><div class="story-icon">✎</div><h3>School days</h3><p>Two people who were once just school friends, sharing ordinary days that would become precious memories.</p><span class="handwritten">the beginning ♡</span></article>
+        <article class="story-card featured reveal"><span class="chapter-number">02</span><div class="story-icon">♡</div><h3>Something changed</h3><p>Somewhere between the conversations, smiles and little moments, you became someone incredibly special to me.</p><span class="handwritten">my favourite plot twist</span></article>
+        <article class="story-card reveal"><span class="chapter-number">03</span><div class="story-icon">∞</div><h3>Different colleges</h3><p>Now our days happen in different places, but the distance between our colleges doesn't change what you mean to me.</p><span class="handwritten">still us. always.</span></article>
+      </div>
+      <div class="quote-strip reveal"><span>“</span><p>Out of all the people, places and possibilities,<br>I'm so glad our paths crossed.</p><span>”</span></div>
+    </section>
+
+    <section class="section moments-section" id="moments">
+      <div class="section-heading reveal"><p class="eyebrow">Chapter two · our little universe</p><h2>The moments I <em>keep.</em></h2><p>Not every favourite memory fits into a photograph.</p></div>
+      <div class="polaroid-wall">
+        <figure class="polaroid tilt-left reveal"><div class="photo-placeholder photo-blush"><span>♡</span><small>your smile</small></div><figcaption>The kind of smile that fixes a day.</figcaption><b class="photo-label">01 / favourite</b></figure>
+        <figure class="polaroid tilt-right reveal"><div class="photo-placeholder photo-lavender"><span>✧</span><small>our talks</small></div><figcaption>Conversations I never want to end.</figcaption><b class="photo-label">02 / endless</b></figure>
+        <figure class="polaroid tilt-left reveal"><div class="photo-placeholder photo-cream"><span>☾</span><small>little things</small></div><figcaption>The smallest things become the biggest memories.</figcaption><b class="photo-label">03 / treasured</b></figure>
+      </div>
+      <p class="photo-tip reveal">A little space for our real photos — replace these cards with your favourite pictures before sharing. ♡</p>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal"><p class="eyebrow">Chapter three · open when you're ready</p><h2>A letter, <em>to you.</em></h2><p>Some things deserve more than a text message.</p></div>
+      <div class="envelope-wrap reveal" id="envelopeWrap">
+        <button class="envelope" id="openLetter" aria-label="Open your letter">
+          <span class="envelope-back"></span><span class="letter-preview">For Vishu, with love</span><span class="envelope-flap"></span><span class="envelope-front"></span><span class="wax-seal">♥</span>
+        </button>
+        <p class="envelope-hint" id="envelopeHint">Tap the envelope to open your letter</p>
+      </div>
+      <article class="letter-paper" id="letterPaper" aria-hidden="true">
+        <div class="paper-top">A NOTE FOR MY FAVOURITE HUMAN</div>
+        <h3>Dear Vishu,</h3>
+        <p>Happy first anniversary. ❤️</p>
+        <p>It's a little crazy to think that we started as school friends and made it here. A year of us — of laughs, conversations, silly moments, and memories that I know I'll keep close for a long time.</p>
+        <p>Even though we're now in different PU colleges and our everyday routines look different, you still have your own special place in my day. I hope you never forget how appreciated you are.</p>
+        <p>Thank you for being you, for all the little things, and for making this year feel so meaningful. I don't know every chapter that's waiting for us, but I’m excited for the memories we still get to make — one day at a time.</p>
+        <p class="letter-signoff">Here's to our first 365 days,<br>and to many more little moments. <span>♡</span></p>
+        <p class="signature">Yours, always — me.</p>
+        <button class="close-letter" id="closeLetter">Fold this letter ✧</button>
+      </article>
+    </section>
+
+    <section class="section promise-section" id="promise">
+      <div class="section-heading reveal"><p class="eyebrow">Chapter four · still unfolding</p><h2>Here's to <em>what's next.</em></h2><p>No grand predictions. Just a few things I hope we keep.</p></div>
+      <div class="promise-list">
+        <div class="promise reveal"><span>01</span><p>Keep laughing at the most random things.</p><b>♡</b></div>
+        <div class="promise reveal"><span>02</span><p>Keep making time for each other, even on busy days.</p><b>♡</b></div>
+        <div class="promise reveal"><span>03</span><p>Keep celebrating the small wins and supporting each other.</p><b>♡</b></div>
+        <div class="promise reveal"><span>04</span><p>Keep creating memories that become our favourite stories.</p><b>♡</b></div>
+      </div>
+      <div class="final-note reveal"><div class="final-sparkle">✦</div><p class="eyebrow">To my Vishu</p><h2>One year down.<br><em>A lifetime of memories to make.</em></h2><p>Happy anniversary, my favourite person.</p><div class="big-heart">♥</div><button class="surprise-button" id="surpriseButton">One last little surprise ✨</button><p class="surprise-message" id="surpriseMessage" aria-live="polite">If I had to go back and live this year again, I'd still be happy that it led me to you. ♡</p></div>
+    </section>
+  </main>
+
+  <footer><span>Made with a whole lot of love</span><b>VISHU ♥</b><span>365 days of us · and counting</span></footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
